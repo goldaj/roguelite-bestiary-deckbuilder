@@ -22,3 +22,8 @@
 - Le pool garantit au moins un coût <=3 si disponible. Ne pas confondre ce garde-fou avec une étude d'équilibrage du deck, qui manque.
 - Lire `docs/REWARD_DRAFT.md`. Tests sans Pygame graphique : `python -m unittest discover -s tests -p 'test_card_reward_choice.py' -v`. Vérifier CI et UI vraie avant fusion.
 - Conserver les fichiers historiques, les sauvegardes utilisateur et l'intégration précédente des 90 cartes/captures.
+
+
+## Socle commun des agents
+
+Lorsque le référentiel privé du propriétaire est accessible via un accès autorisé ou une installation locale, charger ses instructions et les skills pertinents à une révision approuvée. Les règles locales, autorisations, branches et validations restent prioritaires. Signaler les accès manquants et ne pas publier de contenu privé. Cette intégration ne constitue pas une autorisation de déploiement, d'opération financière ou d'expérimentation.
