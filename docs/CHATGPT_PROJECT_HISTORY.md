@@ -57,3 +57,10 @@ Lorsque des exports ChatGPT authentiques sont fournis, les archiver par session,
 ## CI complète du dépôt : régression puis correction
 
 Premier run de la suite intégrale : 54 tests réussis, 2 échecs. L'ancien test `test_end_turn_refills_hand_and_captures_new_card` attendait une récompense automatique désormais supprimée ; il a été réécrit pour vérifier l'état `reward`, la décision du joueur et la carte réellement ajoutée. L'autre échec, `test_dead_cards_are_not_revived_on_next_stage`, a révélé des références persistantes à des créatures détruites dans `hand` et `draw_pile` pendant le nouvel écran. Le moteur vide désormais les piles du combat achevé avant le choix ; `start_combat` les reconstruit ensuite à partir du deck survivant. Les tests historiques ne sont pas désactivés. Recontrôler le nouveau run CI avant de fusionner.
+
+## 2026-12-26 — Budgets théoriques du catalogue
+
+Date de séance, heures individuelles non disponibles. Résumés limités à ce dépôt, hors échanges privés, identifiants et sorties brutes.
+
+- **Utilisateur** (résumé) — Vérifier l’existant, avancer dépôt par dépôt, tester la parité et documenter la reprise. Étendre ensuite la passe et fusionner les intégrations contrôlées.
+- **Assistant** (résumé) — Sur 90 cartes, les deux calculs donnent 14 budgets dans la tolérance et 76 hors limite. Aucun paramètre de jeu modifié. [Protocole, limites et retour arrière](../PROJECT_TOOLKIT.md).
