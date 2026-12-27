@@ -42,3 +42,7 @@ Ces dépôts conservent des expériences distinctes, à différents niveaux d'av
 ## Choix de récompense après combat (branche de revue)
 
 La branche `feat/meaningful-card-rewards-20261029`, empilée sur la PR de corrections #1, ajoute un **draft jouable de trois cartes** après chaque victoire intermédiaire. Chaque joueur peut choisir une carte pour son deck ou passer, plutôt que recevoir un ajout aléatoire obligatoire. Contrôles : souris, touches 1/2/3, S ou Échap pour passer. Au moins une proposition coûte au plus 3 énergie. Voir [docs/REWARD_DRAFT.md](docs/REWARD_DRAFT.md), tests de règles et limites d'équilibrage.
+
+## Licence
+
+La [licence MIT](LICENSE) couvre le code, les textes, les cartes et les graphismes dont goldaj détient les droits. Les dépendances et ressources de tiers conservent leurs propres licences.

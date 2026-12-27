@@ -333,7 +333,7 @@ Nous accueillons les contributions ! Voir [CONTRIBUTING.md](CONTRIBUTING.md)
 
 ## 📄 License
 
-MIT License - voir [LICENSE](LICENSE)
+MIT License - voir [LICENSE](../LICENSE)
 
 ---
 
